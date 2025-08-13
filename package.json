@@ -1,0 +1,55 @@
+{
+  "name": "masterlink-backend-sdk",
+  "version": "1.0.0",
+  "description": "Masterlink SDK 封裝，專為後端應用程式設計，提供簡潔易用的 API 來存取台灣證券市場的交易和行情資料",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "keywords": [
+    "masterlink",
+    "trading",
+    "stock",
+    "taiwan",
+    "market-data",
+    "sdk",
+    "backend"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SmallpTsai/masterlink-backend-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SmallpTsai/masterlink-backend-sdk/issues"
+  },
+  "homepage": "https://github.com/SmallpTsai/masterlink-backend-sdk#readme",
+  "peerDependencies": {
+    "masterlink-sdk": "1.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/jest": "^29.0.0",
+    "typescript": "^5.0.0",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "rimraf": "^5.0.0",
+    "masterlink-sdk": "file:../lib/masterlink-sdk-1.0.1.tgz"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+} 
